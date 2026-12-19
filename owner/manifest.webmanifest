@@ -1,0 +1,25 @@
+{
+  "id": "./owner/",
+  "name": "UMAKURASA OWNER",
+  "short_name": "UMAKURASA OWNER",
+  "description": "Shortcut resmi UMAKURASA OWNER",
+  "start_url": "./launch.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#064b2b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
